@@ -1,3 +1,3 @@
 Welcome to the auto-sync wiki!
 
-[Documents] and [Tips] is welcome.
+[Documents](Documents) and [Tips](Tips) is welcome.
